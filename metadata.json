@@ -1,0 +1,8 @@
+{
+  "name": "Jarvis AirDraw",
+  "description": "A futuristic 'Jarvis' interface that uses hand tracking to draw in the air and the Gemini Live API for voice-driven intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
